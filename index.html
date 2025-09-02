@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Datos de Países</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f8f9fa;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    .navbar {
+      background-color: #0d6efd;
+    }
+    .navbar-brand, .nav-link, .navbar-text {
+      color: white !important;
+    }
+    .card {
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: background-color 0.3s, color 0.3s;
+    }
+    .card-header {
+      background-color: #0d6efd;
+      color: white;
+      font-weight: bold;
+    }
+    footer {
+      background-color: #0d6efd;
+      color: white;
+      padding: 15px 0;
+      text-align: center;
+      margin-top: 30px;
+    }
+    /* Modo oscuro */
+    body.dark-mode {
+      background-color: #121212;
+      color: #e1e1e1;
+    }
+    body.dark-mode .navbar {
+      background-color: #212529;
+    }
+    body.dark-mode .card {
+      background-color: #1e1e1e;
+      color: #e1e1e1;
+      box-shadow: 0 4px 8px rgba(255,255,255,0.1);
+    }
+    body.dark-mode .card-header {
+      background-color: #343a40;
+    }
+    body.dark-mode footer {
+      background-color: #212529;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top shadow navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">Datos de Países</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#colombia">Colombia</a></li>
+          <li class="nav-item"><a class="nav-link" href="#mexico">México</a></li>
+          <li class="nav-item"><a class="nav-link" href="#eeuu">Estados Unidos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#espana">España</a></li>
+          <li class="nav-item"><a class="nav-link" href="#japon">Japón</a></li>
+          <li class="nav-item"><a class="nav-link" href="#alemania">Alemania</a></li>
+        </ul>
+        <button id="toggle-dark" class="btn btn-outline-light ms-3"><i class="bi bi-moon"></i></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-5">
+
+    <!-- Tarjeta País -->
+    <div id="colombia" class="card mb-5">
+      <div class="card-header d-flex align-items-center">
+        <img src="https://flagcdn.com/w40/co.png" class="me-2" alt="Colombia"> Colombia
+      </div>
+      <div class="card-body">
+        <p><i class="bi bi-geo-alt"></i> <b>Capital:</b> Bogotá</p>
+        <p><i class="bi bi-people"></i> <b>Población:</b> 52 millones</p>
+        <p><i class="bi bi-globe"></i> <b>Continente:</b> América</p>
+        <p><i class="bi bi-currency-dollar"></i> <b>Moneda:</b> Peso colombiano</p>
+        <p><i class="bi bi-translate"></i> <b>Lenguas:</b> Español</p>
+        <p><i class="bi bi-cloud-sun"></i> <b>Clima:</b> Tropical variado</p>
+        <p><i class="bi bi-person-badge"></i> <b>Presidente:</b> Gustavo Petro</p>
+        <p><i class="bi bi-aspect-ratio"></i> <b>Superficie:</b> 1.142.000 km²</p>
+        <p><i class="bi bi-browser-chrome"></i> <b>Sitios oficiales:</b> <a href="https://www.gov.co" target="_blank">gov.co</a></p>
+        <p><i class="bi bi-facebook"></i> <b>Redes más usadas:</b> Facebook, Instagram</p>
+        <p><i class="bi bi-briefcase"></i> <b>Sector principal:</b> Café y petróleo</p>
+        <p><i class="bi bi-cpu"></i> <b>Tecnología:</b> En crecimiento</p>
+      </div>
+    </div>
+
+    <!-- México -->
+    <div id="mexico" class="card mb-5">
+      <div class="card-header d-flex align-items-center">
+        <img src="https://flagcdn.com/w40/mx.png" class="me-2" alt="México"> México
+      </div>
+      <div class="card-body">
+        <p><i class="bi bi-geo-alt"></i> <b>Capital:</b> Ciudad de México</p>
+        <p><i class="bi bi-people"></i> <b>Población:</b> 126 millones</p>
+        <p><i class="bi bi-globe"></i> <b>Continente:</b> América</p>
+        <p><i class="bi bi-currency-dollar"></i> <b>Moneda:</b> Peso mexicano</p>
+        <p><i class="bi bi-translate"></i> <b>Lenguas:</b> Español</p>
+        <p><i class="bi bi-cloud-sun"></i> <b>Clima:</b> Variado</p>
+        <p><i class="bi bi-person-badge"></i> <b>Presidente:</b> Andrés Manuel López Obrador</p>
+        <p><i class="bi bi-aspect-ratio"></i> <b>Superficie:</b> 1.973.000 km²</p>
+        <p><i class="bi bi-browser-chrome"></i> <b>Sitios oficiales:</b> <a href="https://www.gob.mx" target="_blank">gob.mx</a></p>
+        <p><i class="bi bi-facebook"></i> <b>Redes más usadas:</b> WhatsApp, Facebook</p>
+        <p><i class="bi bi-briefcase"></i> <b>Sector principal:</b> Manufactura y petróleo</p>
+        <p><i class="bi bi-cpu"></i> <b>Tecnología:</b> En expansión</p>
+      </div>
+    </div>
+
+    <!-- Estados Unidos -->
+    <div id="eeuu" class="card mb-5">
+      <div class="card-header d-flex align-items-center">
+        <img src="https://flagcdn.com/w40/us.png" class="me-2" alt="EEUU"> Estados Unidos
+      </div>
+      <div class="card-body">
+        <p><i class="bi bi-geo-alt"></i> <b>Capital:</b> Washington D.C.</p>
+        <p><i class="bi bi-people"></i> <b>Población:</b> 331 millones</p>
+        <p><i class="bi bi-globe"></i> <b>Continente:</b> América</p>
+        <p><i class="bi bi-currency-dollar"></i> <b>Moneda:</b> Dólar estadounidense</p>
+        <p><i class="bi bi-translate"></i> <b>Lenguas:</b> Inglés</p>
+        <p><i class="bi bi-cloud-sun"></i> <b>Clima:</b> Variado</p>
+        <p><i class="bi bi-person-badge"></i> <b>Presidente:</b> Joe Biden</p>
+        <p><i class="bi bi-aspect-ratio"></i> <b>Superficie:</b> 9.834.000 km²</p>
+        <p><i class="bi bi-browser-chrome"></i> <b>Sitios oficiales:</b> <a href="https://www.usa.gov" target="_blank">usa.gov</a></p>
+        <p><i class="bi bi-facebook"></i> <b>Redes más usadas:</b> Facebook, Instagram, Twitter</p>
+        <p><i class="bi bi-briefcase"></i> <b>Sector principal:</b> Tecnología y servicios</p>
+        <p><i class="bi bi-cpu"></i> <b>Tecnología:</b> Muy avanzado</p>
+      </div>
+    </div>
+
+    <!-- España -->
+    <div id="espana" class="card mb-5">
+      <div class="card-header d-flex align-items-center">
+        <img src="https://flagcdn.com/w40/es.png" class="me-2" alt="España"> España
+      </div>
+      <div class="card-body">
+        <p><i class="bi bi-geo-alt"></i> <b>Capital:</b> Madrid</p>
+        <p><i class="bi bi-people"></i> <b>Población:</b> 47 millones</p>
+        <p><i class="bi bi-globe"></i> <b>Continente:</b> Europa</p>
+        <p><i class="bi bi-currency-dollar"></i> <b>Moneda:</b> Euro</p>
+        <p><i class="bi bi-translate"></i> <b>Lenguas:</b> Español</p>
+        <p><i class="bi bi-cloud-sun"></i> <b>Clima:</b> Mediterráneo</p>
+        <p><i class="bi bi-person-badge"></i> <b>Presidente:</b> Pedro Sánchez</p>
+        <p><i class="bi bi-aspect-ratio"></i> <b>Superficie:</b> 505.990 km²</p>
+        <p><i class="bi bi-browser-chrome"></i> <b>Sitios oficiales:</b> <a href="https://www.lamoncloa.gob.es" target="_blank">lamoncloa.gob.es</a></p>
+        <p><i class="bi bi-facebook"></i> <b>Redes más usadas:</b> Instagram, WhatsApp</p>
+        <p><i class="bi bi-briefcase"></i> <b>Sector principal:</b> Turismo y servicios</p>
+        <p><i class="bi bi-cpu"></i> <b>Tecnología:</b> Avanzado en ciertos sectores</p>
+      </div>
+    </div>
+
+    <!-- Japón -->
+    <div id="japon" class="card mb-5">
+      <div class="card-header d-flex align-items-center">
+        <img src="https://flagcdn.com/w40/jp.png" class="me-2" alt="Japón"> Japón
+      </div>
+      <div class="card-body">
+        <p><i class="bi bi-geo-alt"></i> <b>Capital:</b> Tokio</p>
+        <p><i class="bi bi-people"></i> <b>Población:</b> 125 millones</p>
+        <p><i class="bi bi-globe"></i> <b>Continente:</b> Asia</p>
+        <p><i class="bi bi-currency-dollar"></i> <b>Moneda:</b> Yen</p>
+        <p><i class="bi bi-translate"></i> <b>Lenguas:</b> Japonés</p>
+        <p><i class="bi bi-cloud-sun"></i> <b>Clima:</b> Templado</p>
+        <p><i class="bi bi-person-badge"></i> <b>Primer Ministro:</b> Fumio Kishida</p>
+        <p><i class="bi bi-aspect-ratio"></i> <b>Superficie:</b> 377.975 km²</p>
+        <p><i class="bi bi-browser-chrome"></i> <b>Sitios oficiales:</b> <a href="https://www.japan.go.jp" target="_blank">japan.go.jp</a></p>
+        <p><i class="bi bi-facebook"></i> <b>Redes más usadas:</b> LINE, Twitter</p>
+        <p><i class="bi bi-briefcase"></i> <b>Sector principal:</b> Tecnología y automóviles</p>
+        <p><i class="bi bi-cpu"></i> <b>Tecnología:</b> Muy avanzado</p>
+      </div>
+    </div>
+
+    <!-- Alemania -->
+    <div id="alemania" class="card mb-5">
+      <div class="card-header d-flex align-items-center">
+        <img src="https://flagcdn.com/w40/de.png" class="me-2" alt="Alemania"> Alemania
+      </div>
+      <div class="card-body">
+        <p><i class="bi bi-geo-alt"></i> <b>Capital:</b> Berlín</p>
+        <p><i class="bi bi-people"></i> <b>Población:</b> 83 millones</p>
+        <p><i class="bi bi-globe"></i> <b>Continente:</b> Europa</p>
+        <p><i class="bi bi-currency-dollar"></i> <b>Moneda:</b> Euro</p>
+        <p><i class="bi bi-translate"></i> <b>Lenguas:</b> Alemán</p>
+        <p><i class="bi bi-cloud-sun"></i> <b>Clima:</b> Templado oceánico</p>
+        <p><i class="bi bi-person-badge"></i> <b>Primer Ministro:</b> Olaf Scholz</p>
+        <p><i class="bi bi-aspect-ratio"></i> <b>Superficie:</b> 357.022 km²</p>
+        <p><i class="bi bi-browser-chrome"></i> <b>Sitios oficiales:</b> <a href="https://www.bundesregierung.de" target="_blank">bundesregierung.de</a></p>
+        <p><i class="bi bi-facebook"></i> <b>Redes más usadas:</b> WhatsApp, Instagram</p>
+        <p><i class="bi bi-briefcase"></i> <b>Sector principal:</b> Automotriz e industria</p>
+        <p><i class="bi bi-cpu"></i> <b>Tecnología:</b> Muy desarrollado</p>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    Departamento de Informática - IETLI 2025 | Desarrollado por: Ing. César Pacheco Cabarcas
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const toggleDark = document.getElementById("toggle-dark");
+    toggleDark.addEventListener("click", () => {
+      document.body.classList.toggle("dark-mode");
+      toggleDark.innerHTML = document.body.classList.contains("dark-mode")
+        ? '<i class="bi bi-brightness-high"></i>'
+        : '<i class="bi bi-moon"></i>';
+    });
+  </script>
+</body>
+</html>
